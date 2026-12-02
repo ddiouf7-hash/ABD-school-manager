@@ -1,0 +1,9 @@
+<h1>Supprimer {{ teacher.first_name }} {{ teacher.last_name }} ?</h1>
+<p>Es-tu sûr de vouloir supprimer ce professeur ?</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Oui, supprimer</button>
+</form>
+
+<a href="{% url 'teacher_list' %}">Annuler</a>

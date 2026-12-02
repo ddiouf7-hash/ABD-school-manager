@@ -1,0 +1,9 @@
+<h1>Ajouter / Modifier un professeur</h1>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Enregistrer</button>
+</form>
+
+<a href="{% url 'teacher_list' %}">Retour à la liste</a>

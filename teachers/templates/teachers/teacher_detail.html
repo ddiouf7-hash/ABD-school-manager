@@ -1,0 +1,7 @@
+<h1>{{ teacher.first_name }} {{ teacher.last_name }}</h1>
+<p><strong>Email :</strong> {{ teacher.email }}</p>
+<p><strong>Matière :</strong> {{ teacher.subject }}</p>
+
+<a href="{% url 'teacher_update' teacher.id %}">Modifier</a> |
+<a href="{% url 'teacher_delete' teacher.id %}">Supprimer</a> |
+<a href="{% url 'teacher_list' %}">Retour à la liste</a>
